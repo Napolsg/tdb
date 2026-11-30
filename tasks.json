@@ -1,6 +1,17 @@
 {
   "tasks": [
     {
+      "id": 1796053506461,
+      "title": "Appel mec cheminée",
+      "priority": "high",
+      "project": "",
+      "assignee": "",
+      "assigneeRef": "__me__",
+      "done": false,
+      "created": "2026-11-30T15:45:05.957Z",
+      "owner": "Bitchoun"
+    },
+    {
       "id": 1795679160924,
       "title": "Acheter souffleuse jardin",
       "priority": "medium",
