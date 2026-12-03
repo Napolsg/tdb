@@ -1,59 +1,15 @@
 {
   "tasks": [
     {
-      "id": 1796210745995,
-      "title": "Révision voiture",
-      "priority": "high",
-      "project": "",
-      "assignee": "",
-      "assigneeRef": "__me__",
-      "done": false,
-      "created": "2026-12-02T11:25:45.174Z",
-      "owner": "Napo"
-    },
-    {
-      "id": 1793874124401,
-      "title": "Bureau",
-      "priority": "medium",
-      "project": "",
-      "assignee": "",
-      "assigneeRef": "__both_0__",
-      "done": false,
-      "created": "2026-11-05T10:22:04.282Z",
-      "owner": "Napo"
-    },
-    {
-      "id": 1788521939524,
-      "title": "Relancer psy",
+      "id": 1796289471494,
+      "title": "Séjour St cloud : éternelle ND",
       "priority": "medium",
       "project": "",
       "assignee": "",
       "assigneeRef": "__me__",
       "done": false,
-      "created": "2026-09-04T11:38:59.404Z",
-      "owner": "Napo"
-    },
-    {
-      "id": 1788453489984,
-      "title": "Merlin Maxi",
-      "priority": "high",
-      "project": "",
-      "assignee": "",
-      "assigneeRef": "__me__",
-      "done": false,
-      "created": "2026-09-03T16:38:09.877Z",
-      "owner": "Napo"
-    },
-    {
-      "id": 1788453461109,
-      "title": "Commande à régler",
-      "priority": "medium",
-      "project": "",
-      "assignee": "",
-      "assigneeRef": "__me__",
-      "done": false,
-      "created": "2026-09-03T16:37:40.838Z",
-      "owner": "Napo"
+      "created": "2026-12-03T09:17:50.923Z",
+      "owner": "Bitchoun"
     },
     {
       "id": 1796053506461,
@@ -133,17 +89,6 @@
       "owner": "Bitchoun"
     },
     {
-      "id": 1793295389871,
-      "title": "Dîner Raulin quand et avec qui ??",
-      "priority": "medium",
-      "project": "",
-      "assignee": "",
-      "assigneeRef": "__me__",
-      "done": false,
-      "created": "2026-10-29T17:36:29.495Z",
-      "owner": "Bitchoun"
-    },
-    {
       "id": 1792585571648,
       "title": "Demander remplacement aspi",
       "priority": "medium",
@@ -197,9 +142,98 @@
       "done": false,
       "created": "2026-09-10T07:12:39.048Z",
       "owner": "Bitchoun"
+    },
+    {
+      "id": 1796207423941,
+      "title": "Kdo garance",
+      "priority": "high",
+      "project": "",
+      "assignee": "",
+      "assigneeRef": "__me__",
+      "done": false,
+      "created": "2026-12-02T10:30:23.807Z",
+      "owner": "Bitchoun"
+    },
+    {
+      "id": 1796205796043,
+      "title": "Date dîner Raulin !!",
+      "priority": "high",
+      "project": "",
+      "assignee": "",
+      "assigneeRef": "__me__",
+      "done": false,
+      "created": "2026-12-02T10:03:15.873Z",
+      "owner": "Bitchoun"
+    },
+    {
+      "id": 1796205783689,
+      "title": "Crèche et sapin",
+      "priority": "high",
+      "project": "",
+      "assignee": "",
+      "assigneeRef": "__me__",
+      "done": false,
+      "created": "2026-12-02T10:03:02.917Z",
+      "owner": "Bitchoun"
+    },
+    {
+      "id": 1796210745995,
+      "title": "Révision voiture",
+      "priority": "high",
+      "project": "",
+      "assignee": "",
+      "assigneeRef": "__me__",
+      "done": false,
+      "created": "2026-12-02T11:25:45.174Z",
+      "owner": "Napo"
+    },
+    {
+      "id": 1793874124401,
+      "title": "Bureau",
+      "priority": "medium",
+      "project": "",
+      "assignee": "",
+      "assigneeRef": "__both_0__",
+      "done": false,
+      "created": "2026-11-05T10:22:04.282Z",
+      "owner": "Napo"
+    },
+    {
+      "id": 1788521939524,
+      "title": "Relancer psy",
+      "priority": "medium",
+      "project": "",
+      "assignee": "",
+      "assigneeRef": "__me__",
+      "done": false,
+      "created": "2026-09-04T11:38:59.404Z",
+      "owner": "Napo"
+    },
+    {
+      "id": 1788453489984,
+      "title": "Merlin Maxi",
+      "priority": "high",
+      "project": "",
+      "assignee": "",
+      "assigneeRef": "__me__",
+      "done": false,
+      "created": "2026-09-03T16:38:09.877Z",
+      "owner": "Napo"
+    },
+    {
+      "id": 1788453461109,
+      "title": "Commande à régler",
+      "priority": "medium",
+      "project": "",
+      "assignee": "",
+      "assigneeRef": "__me__",
+      "done": false,
+      "created": "2026-09-03T16:37:40.838Z",
+      "owner": "Napo"
     }
   ],
   "deletedIds": [
+    "1777381344112",
     "1776327292807",
     "1776328765293",
     "1776328288143",
@@ -214,7 +248,6 @@
     "1776329619280",
     "1776333783280",
     "1776330326245",
-    "1777381344112",
     "1777303089212",
     "1777382729791",
     "1776855170315",
@@ -231,9 +264,9 @@
     "1778035043100",
     "1777717381621",
     "1777996029295",
+    "1778706426449",
     "1777717386387",
     "1780046259649",
-    "1778706426449",
     "1778668892793",
     "1777292103620",
     "1777284394631",
@@ -279,6 +312,7 @@
     "1794574791193",
     "1792834579279",
     "1792701547326",
-    "1792518562893"
+    "1792518562893",
+    "1793295389871"
   ]
 }
