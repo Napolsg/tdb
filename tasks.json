@@ -12,17 +12,6 @@
       "owner": "Bitchoun"
     },
     {
-      "id": 1796053506461,
-      "title": "Appel mec cheminée",
-      "priority": "high",
-      "project": "",
-      "assignee": "",
-      "assigneeRef": "__me__",
-      "done": true,
-      "created": "2026-11-30T15:45:05.957Z",
-      "owner": "Bitchoun"
-    },
-    {
       "id": 1795679160924,
       "title": "Acheter souffleuse jardin",
       "priority": "medium",
@@ -141,17 +130,6 @@
       "assigneeRef": "__me__",
       "done": false,
       "created": "2026-09-10T07:12:39.048Z",
-      "owner": "Bitchoun"
-    },
-    {
-      "id": 1796207423941,
-      "title": "Kdo garance",
-      "priority": "high",
-      "project": "",
-      "assignee": "",
-      "assigneeRef": "__me__",
-      "done": true,
-      "created": "2026-12-02T10:30:23.807Z",
       "owner": "Bitchoun"
     },
     {
@@ -313,6 +291,8 @@
     "1792834579279",
     "1792701547326",
     "1792518562893",
-    "1793295389871"
+    "1793295389871",
+    "1796053506461",
+    "1796207423941"
   ]
 }
