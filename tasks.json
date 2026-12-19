@@ -1,6 +1,17 @@
 {
   "tasks": [
     {
+      "id": 1797705842215,
+      "title": "Contacter l’assurance pour Côme",
+      "priority": "medium",
+      "project": "",
+      "assignee": "",
+      "assigneeRef": "__me__",
+      "done": false,
+      "created": "2026-12-19T18:44:01.614Z",
+      "owner": "Bitchoun"
+    },
+    {
       "id": 1796641232641,
       "title": "Rapp Dominique Lassus",
       "priority": "medium",
