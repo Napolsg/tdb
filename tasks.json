@@ -133,17 +133,6 @@
       "owner": "Bitchoun"
     },
     {
-      "id": 1796205783689,
-      "title": "Crèche et sapin",
-      "priority": "high",
-      "project": "",
-      "assignee": "",
-      "assigneeRef": "__me__",
-      "done": true,
-      "created": "2026-12-02T10:03:02.917Z",
-      "owner": "Bitchoun"
-    },
-    {
       "id": 1793874124401,
       "title": "Bureau",
       "priority": "medium",
@@ -275,6 +264,7 @@
     "1796289471494",
     "1795075907644",
     "1794363997470",
-    "1796210745995"
+    "1796210745995",
+    "1796205783689"
   ]
 }
